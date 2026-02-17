@@ -1,8 +1,10 @@
 ## 🌍 Translation files
 
+On this page you can found how to use different built-in translation formats.
+
 Default Gson (`.json`) and Properties (`.properties`) sources parses data differently,  
 but most of them are just key-value pairs.<br>
-Here is description of builtin formats:
+Here is detailed descriptions of this formats:
 
 ### Properties
 Simplest translation source. Each key correspond to one basic translation, so no plurals allowed.<br>
