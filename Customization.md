@@ -1,6 +1,6 @@
-## 🧱 Extending
-
 This page describes how to customize IndigoI18n behaviour.
+
+## 🧱 Extending
 
 You can extend different parts of system by subclassing and overriding methods  
 or adding new converters, renderers etc.
